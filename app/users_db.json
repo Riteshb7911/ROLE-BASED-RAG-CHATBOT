@@ -1,0 +1,38 @@
+{
+  "tony": {
+    "password": "password123",
+    "role": "engineering"
+  },
+  "bruce": {
+    "password": "securepass",
+    "role": "marketing"
+  },
+  "sam": {
+    "password": "financepass",
+    "role": "finance"
+  },
+  "peter": {
+    "password": "pete123",
+    "role": "engineering"
+  },
+  "sid": {
+    "password": "sidpass123",
+    "role": "marketing"
+  },
+  "natasha": {
+    "password": "hrpass123",
+    "role": "hr"
+  },
+  "ritesh": {
+    "password": "ritesh123",
+    "role": "c_level"
+  },
+  "sumeet": {
+    "password": "sumeet123",
+    "role": "engineering"
+  },
+  "ritz": {
+    "password": "ritz123",
+    "role": "employee"
+  }
+}
